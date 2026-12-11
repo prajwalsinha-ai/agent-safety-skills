@@ -1,0 +1,1 @@
+{"name":"agent-safety-skills","owner":{"name":"Prajwal Sinha"},"plugins":[{"description":"Agent Skills for AI agent safety: prompt-injection checks, secrets scanning, MCP config audits and repo memory.","name":"agent-safety","source":"./"}]}
